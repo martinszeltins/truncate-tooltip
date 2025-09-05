@@ -2,5 +2,5 @@
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
-  modules: ['@nuxtjs/tailwindcss', '@vueuse/nuxt']
+  modules: ['@nuxtjs/tailwindcss', '@vueuse/nuxt', 'floating-vue/nuxt'],
 })
